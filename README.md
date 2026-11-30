@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Sai Lochan
 
-<!--
-**sailochan19171/sailochan19171** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at Winit in Hyderabad. I build mobile and web applications, mainly offline-first Sales Force Automation platforms.
 
-Here are some ideas to get you started:
+**Mobile and web:** React Native, Expo, React.js, Next.js, TypeScript, Tailwind CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend and data:** Node.js, Fastify, FastAPI, PostgreSQL, SQLite, MongoDB
+
+**AI and computer vision:** Python, TensorFlow, OpenCV, RAG
+
+**Also:** Healthcare EDI (X12), REST APIs, Jest, Maestro, CI/CD
+
+[LinkedIn](https://www.linkedin.com/in/sai-lochan-adusumalli-1a6bb824b) · srisailochan@gmail.com
