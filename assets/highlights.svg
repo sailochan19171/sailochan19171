@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Work highlights">
+  <defs>
+    <style>
+      .card { fill: #0f172a; stroke: #1e3a5f; stroke-width: 1.5; }
+      .num { font: 700 40px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #67e8f9; }
+      .lbl { font: 400 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .c { opacity: 0; animation: pop .7s ease-out forwards; }
+      .c1 { animation-delay: .1s; } .c2 { animation-delay: .3s; } .c3 { animation-delay: .5s; } .c4 { animation-delay: .7s; }
+      @keyframes pop { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+      @media (prefers-reduced-motion: reduce) { * { animation-duration: .01s !important; animation-delay: 0s !important; } }
+    </style>
+  </defs>
+  <g class="c c1"><rect class="card" x="10" y="10" width="280" height="130" rx="14"/><text class="num" x="34" y="66">3</text><text class="lbl" x="34" y="96">field sales (SFA) products</text><text class="lbl" x="34" y="118">shipped at Winit</text></g>
+  <g class="c c2"><rect class="card" x="310" y="10" width="280" height="130" rx="14"/><text class="num" x="334" y="66">15,000+</text><text class="lbl" x="334" y="96">daily EDI transactions</text><text class="lbl" x="334" y="118">at a 99.7% success rate</text></g>
+  <g class="c c3"><rect class="card" x="610" y="10" width="280" height="130" rx="14"/><text class="num" x="634" y="66">94%</text><text class="lbl" x="634" y="96">Jest test coverage in</text><text class="lbl" x="634" y="118">the healthcare project</text></g>
+  <g class="c c4"><rect class="card" x="910" y="10" width="280" height="130" rx="14"/><text class="num" x="934" y="66">35%</text><text class="lbl" x="934" y="96">faster page load after</text><text class="lbl" x="934" y="118">performance work</text></g>
+</svg>
